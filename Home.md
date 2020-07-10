@@ -44,7 +44,7 @@ Types of block:
 
 
 * Link * - the edge of the graph.
-> Types of edge:
->> * directed * (default) - indicating the direction of the link
->> * non-directed * - line without direction
+Types of edge:
+  * directed * (default) - indicating the direction of the link
+  * non-directed * - line without direction
 

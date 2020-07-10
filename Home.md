@@ -37,14 +37,14 @@ Flow charts, block diagrams, etc, essentially are the directed graphs.
 Thus we need a language to describe graphs
 ### What kind of objects do we need?
 
-* Block * - the vertex of the graph. 
+* Block - the vertex of the graph. 
 Types of block: 
-   * entity * (default) - just a block. N inputs, N outputs
-   * condition * - N inputs, N outputs, each output has to have a condition
+   * entity (default) - just a block. N inputs, N outputs
+   * condition - N inputs, N outputs, each output has to have a condition
 
 
-* Link * - the edge of the graph.
+* Link - the edge of the graph.
 Types of edge:
-  * directed * (default) - indicating the direction of the link
-  * non-directed * - line without direction
+  * directed (default) - indicating the direction of the link
+  * non-directed - line without direction
 
